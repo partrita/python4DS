@@ -8,3 +8,6 @@ updates:
       # setuptools>=82 removed pkg_resources, which pybtex (via
       # sphinxcontrib-bibtex) still imports. Widening this cap breaks the book build.
       - dependency-name: "setuptools"
+      # jupyter-book 2.x breaks the book build; stay on the 1.x line.
+      - dependency-name: "jupyter-book"
+        update-types: ["version-update:semver-major"]
